@@ -1,0 +1,21 @@
+# Flask本体
+Flask==3.0.3
+
+# CORS対応（Reactと通信するため）
+flask-cors==4.0.0
+
+# Googleトークン検証用
+google-auth==2.35.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.108.0
+
+# PostgreSQL接続（SQLAlchemy + psycopg2）
+SQLAlchemy==2.0.36
+psycopg2-binary==2.9.9
+
+# .envファイルで環境変数を管理（client_id, secretなど）
+python-dotenv==1.0.1
+
+# 日時操作・タイムゾーン対応
+pytz==2024.1

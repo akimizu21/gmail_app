@@ -1,0 +1,7 @@
+## セットアップ
+
+1. `.env.example`を`.env`にコピー
+2. Google Cloud Consoleで認証情報を作成
+3. `client_secret.json`を配置
+4. `pip install -r requirements.txt`
+5. `python app.py`

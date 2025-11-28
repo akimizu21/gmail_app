@@ -1,0 +1,25 @@
+# 環境変数
+.env
+
+# Google認証情報（絶対に公開しない）
+client_secret.json
+tokens/
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node.js
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
